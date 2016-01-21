@@ -1,4 +1,6 @@
-# Digital Health Revolution - Service Registry Wiki
+# DHR Service Registry Wiki
+
+[[Service Registry WADL]]
 
 
 
